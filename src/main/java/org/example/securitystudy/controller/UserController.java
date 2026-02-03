@@ -1,13 +1,13 @@
-package controller;
+package org.example.securitystudy.controller;
 
-import domain.Role;
-import domain.User;
+import org.example.securitystudy.domain.Role;
+import org.example.securitystudy.domain.User;
 import lombok.RequiredArgsConstructor;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
-import repository.UserRepository;
+import org.example.securitystudy.repository.UserRepository;
 
 
 @RestController

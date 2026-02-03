@@ -1,6 +1,6 @@
-package repository;
+package org.example.securitystudy.repository;
 
-import domain.User;
+import org.example.securitystudy.domain.User;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.Optional;
